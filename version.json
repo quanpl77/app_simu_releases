@@ -1,24 +1,24 @@
 {
     "headunit":  {
-                     "version_name":  "2.9.2",
-                     "version_code":  20261132,
-                     "build_version":  "2026.11.28.09.10",
-                     "release_date":  "2026-11-28T02:10:00Z",
+                     "version_name":  "2.9.3",
+                     "version_code":  20261133,
+                     "build_version":  "2026.11.30.16.52",
+                     "release_date":  "2026-11-30T09:52:00Z",
                      "force_after_days":  30,
-                     "release_notes":  "Khắc phục độ tương phản chữ và biểu tượng trên màn hình chọn chế độ Teacher Remote ở cả hai chế độ Sáng và Tối (chuẩn WCAG AA \u003e= 4.5:1); cấu hình màu mặc định chuẩn cho ElevatedButton/FilledButton/AppBar trong SimuTheme; thống nhất nhãn TRUẤT QUYỀN SÁT HẠCH và TRƯỢT trên Head Unit và Remote.",
-                     "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/HeadUnit_HUD_2026.11.28.09.10_release.apk",
-                     "file_size_bytes":  88664718,
-                     "sha256":  "BF06B0B08D52C57F9CA54465B35C13BDEE60B6939D8A73CA3B2EE4037CFB493A"
+                     "release_notes":  "Phân biệt Head Unit và Teacher Remote bằng biểu tượng Android vô-lăng và điện thoại. Đồng bộ biểu tượng Material Rounded trên màn hình chọn bài và cài đặt kết nối.",
+                     "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/HeadUnit_HUD_2026.11.30.16.52_release.apk",
+                     "file_size_bytes":  88665942,
+                     "sha256":  "62B57AA5E2FD38B27F003E91EAC8129BC647E6E45B20878933AAC36FFE8648BD"
                  },
     "teacher":  {
-                    "version_name":  "2.9.2",
-                    "version_code":  20261132,
-                    "build_version":  "2026.11.28.09.10",
-                    "release_date":  "2026-11-28T02:10:00Z",
+                    "version_name":  "2.9.3",
+                    "version_code":  20261133,
+                    "build_version":  "2026.11.30.16.52",
+                    "release_date":  "2026-11-30T09:52:00Z",
                     "force_after_days":  30,
-                    "release_notes":  "Khắc phục độ tương phản chữ và biểu tượng trên màn hình chọn chế độ Teacher Remote ở cả hai chế độ Sáng và Tối (chuẩn WCAG AA \u003e= 4.5:1); cấu hình màu mặc định chuẩn cho ElevatedButton/FilledButton/AppBar trong SimuTheme; thống nhất nhãn TRUẤT QUYỀN SÁT HẠCH và TRƯỢT trên Head Unit và Remote.",
-                    "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/Teacher_Remote_2026.11.28.09.10_release.apk",
-                    "file_size_bytes":  36274270,
-                    "sha256":  "BAF92503B0A57FDC292289560F766774912EE31F5371750BEFEE31F61C46E677"
+                    "release_notes":  "Phân biệt Head Unit và Teacher Remote bằng biểu tượng Android vô-lăng và điện thoại. Đồng bộ biểu tượng Material Rounded trên màn hình chọn bài và cài đặt kết nối.",
+                    "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/Teacher_Remote_2026.11.30.16.52_release.apk",
+                    "file_size_bytes":  36275726,
+                    "sha256":  "BF91C7DBC836F856FD7F0E84FEF01895A207A062866F9477D5019AB3E36B81B5"
                 }
 }
