@@ -1,24 +1,24 @@
 {
-  "headunit": {
-    "version_name": "2.9.4",
-    "version_code": 20261230,
-    "build_version": "2026.12.30.11.37",
-    "release_date": "2026-12-30T04:37:00Z",
-    "force_after_days": 30,
-    "release_notes": "Ổn định Bluetooth: tự kết nối lại khi Head Unit bật muộn hoặc phiên bị gián đoạn; dùng UUID riêng tránh xung đột app máy in và giữ tùy chọn tương thích TS18.",
-    "apk_url": "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/HeadUnit_HUD_2026.12.30.11.37_release.apk",
-    "file_size_bytes": 88666102,
-    "sha256": "0ED2C8337731833554D0932E603587A8B7C12E3ABA3AD3DB5B74D66955630AEA"
-  },
-  "teacher": {
-    "version_name": "2.9.4",
-    "version_code": 20261230,
-    "build_version": "2026.12.30.11.37",
-    "release_date": "2026-12-30T04:37:00Z",
-    "force_after_days": 30,
-    "release_notes": "Ổn định Bluetooth: tự kết nối lại khi Head Unit bật muộn hoặc phiên bị gián đoạn; dùng UUID riêng tránh xung đột app máy in và giữ tùy chọn tương thích TS18.",
-    "apk_url": "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/Teacher_Remote_2026.12.30.11.37_release.apk",
-    "file_size_bytes": 36275726,
-    "sha256": "9CAB52703AF898E5E2CEEC23E739A7F8873A299CAE014A52217E738DC251ABCB"
-  }
+    "headunit":  {
+                     "version_name":  "2.9.5",
+                     "version_code":  20261231,
+                     "build_version":  "2026.12.30.12.31",
+                     "release_date":  "2026-12-30T05:31:00Z",
+                     "force_after_days":  30,
+                     "release_notes":  "Thêm QR tải ứng dụng đối ứng: AHU tải Teacher Remote, Teacher Remote tải ứng dụng AHU. Hộp thoại chỉ hiển thị phiên bản và dung lượng, có QR và nút sao chép liên kết.",
+                     "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/HeadUnit_HUD_2026.12.30.12.31_release.apk",
+                     "file_size_bytes":  88764822,
+                     "sha256":  "7FEEC838BE985DCE22AF8CC71B2D35DA5602C901FA005F050EE6DB94DC7E54BD"
+                 },
+    "teacher":  {
+                    "version_name":  "2.9.5",
+                    "version_code":  20261231,
+                    "build_version":  "2026.12.30.12.31",
+                    "release_date":  "2026-12-30T05:31:00Z",
+                    "force_after_days":  30,
+                    "release_notes":  "Thêm QR tải ứng dụng đối ứng: AHU tải Teacher Remote, Teacher Remote tải ứng dụng AHU. Hộp thoại chỉ hiển thị phiên bản và dung lượng, có QR và nút sao chép liên kết.",
+                    "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/Teacher_Remote_2026.12.30.12.31_release.apk",
+                    "file_size_bytes":  36358154,
+                    "sha256":  "CB10FF0958CAAE8C837ED4114F97B4AD30C529ADF7EBB96C6829D2C85C2E97C3"
+                }
 }
