@@ -1,24 +1,24 @@
 {
-    "headunit":  {
-                     "version_name":  "2.9.3",
-                     "version_code":  20261133,
-                     "build_version":  "2026.11.30.16.52",
-                     "release_date":  "2026-11-30T09:52:00Z",
-                     "force_after_days":  30,
-                     "release_notes":  "Phân biệt Head Unit và Teacher Remote bằng biểu tượng Android vô-lăng và điện thoại. Đồng bộ biểu tượng Material Rounded trên màn hình chọn bài và cài đặt kết nối.",
-                     "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/HeadUnit_HUD_2026.11.30.16.52_release.apk",
-                     "file_size_bytes":  88665942,
-                     "sha256":  "62B57AA5E2FD38B27F003E91EAC8129BC647E6E45B20878933AAC36FFE8648BD"
-                 },
-    "teacher":  {
-                    "version_name":  "2.9.3",
-                    "version_code":  20261133,
-                    "build_version":  "2026.11.30.16.52",
-                    "release_date":  "2026-11-30T09:52:00Z",
-                    "force_after_days":  30,
-                    "release_notes":  "Phân biệt Head Unit và Teacher Remote bằng biểu tượng Android vô-lăng và điện thoại. Đồng bộ biểu tượng Material Rounded trên màn hình chọn bài và cài đặt kết nối.",
-                    "apk_url":  "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/Teacher_Remote_2026.11.30.16.52_release.apk",
-                    "file_size_bytes":  36275726,
-                    "sha256":  "BF91C7DBC836F856FD7F0E84FEF01895A207A062866F9477D5019AB3E36B81B5"
-                }
+  "headunit": {
+    "version_name": "2.9.4",
+    "version_code": 20261230,
+    "build_version": "2026.12.30.11.37",
+    "release_date": "2026-12-30T04:37:00Z",
+    "force_after_days": 30,
+    "release_notes": "Ổn định Bluetooth: tự kết nối lại khi Head Unit bật muộn hoặc phiên bị gián đoạn; dùng UUID riêng tránh xung đột app máy in và giữ tùy chọn tương thích TS18.",
+    "apk_url": "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/HeadUnit_HUD_2026.12.30.11.37_release.apk",
+    "file_size_bytes": 88666102,
+    "sha256": "0ED2C8337731833554D0932E603587A8B7C12E3ABA3AD3DB5B74D66955630AEA"
+  },
+  "teacher": {
+    "version_name": "2.9.4",
+    "version_code": 20261230,
+    "build_version": "2026.12.30.11.37",
+    "release_date": "2026-12-30T04:37:00Z",
+    "force_after_days": 30,
+    "release_notes": "Ổn định Bluetooth: tự kết nối lại khi Head Unit bật muộn hoặc phiên bị gián đoạn; dùng UUID riêng tránh xung đột app máy in và giữ tùy chọn tương thích TS18.",
+    "apk_url": "https://raw.githubusercontent.com/quanpl77/app_simu_releases/main/Teacher_Remote_2026.12.30.11.37_release.apk",
+    "file_size_bytes": 36275726,
+    "sha256": "9CAB52703AF898E5E2CEEC23E739A7F8873A299CAE014A52217E738DC251ABCB"
+  }
 }
